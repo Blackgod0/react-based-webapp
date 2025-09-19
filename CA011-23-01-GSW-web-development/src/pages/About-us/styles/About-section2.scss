@@ -1,0 +1,32 @@
+/* About Section 2 Styles */
+@media (max-width: 478px) {
+    /* Stack content and image vertically */
+    .about-section2 .row {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+  
+    /* Center heading text */
+    .about-section2 .display-6 {
+      text-align: center;
+      font-size: 1.75rem; /* Adjust font size for smaller screens */
+      margin-bottom: 1rem;
+    }
+  
+    /* Center paragraph text */
+    .about-section2 p {
+      text-align: center;
+      font-size: 1rem; /* Adjust font size for smaller screens */
+      margin-bottom: 1rem;
+    }
+  
+    /* Ensure image is centered */
+    .about-section2 .img-fluid {
+      margin: 0 auto;
+      max-height: 300px; /* Adjust max height for smaller screens */
+      object-fit: cover;
+    }
+  }
+  

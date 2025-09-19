@@ -1,0 +1,130 @@
+.home-section6 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  background-color: #fff;
+  padding-bottom: 3rem;
+  min-height: 100%;
+  max-height: 100%;
+
+  &__left {
+    flex: 1 1 35%;
+    background-color: #eee;
+    padding: 3rem 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    max-height: 70vh;
+
+    @media (max-width: 478px) {
+     justify-content: center;
+     justify-items: center;
+     align-items: center;
+    }
+
+    h2 {
+      font-size: 3rem;
+      font-weight: 200;
+      margin-bottom: 1rem;
+      text-align: left;  // Default alignment
+
+      @media (max-width: 768px) {
+        font-size: 3rem;
+      }
+
+      @media (max-width: 478px) {
+        font-size: 2rem;
+        text-align: center;  // Center-align heading for mobile view
+      }
+    }
+
+    p {
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #333;
+      text-align: left;  // Default alignment
+
+      @media (max-width: 478px) {
+        text-align: center;  // Center-align paragraph for mobile view
+        font-size: 0.95rem;
+      }
+    }
+  }
+
+  &__right {
+    flex: 1 1 65%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); // 4 items in normal view
+    gap: 1.5rem;
+    padding: 2rem;
+    background-color: #fff;
+    justify-items: center;  // Center-align cards
+
+    .industry-card {
+      background-color: #111;
+      color: #fff;
+      height: 120px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      border-radius: 4px;
+      transition: all 0.3s ease;
+      cursor: pointer;
+
+      &:hover {
+        background-color: #222;
+      }
+
+      p {
+        margin-top: 0.5rem;
+        font-size: 0.95rem;
+        text-align: center;
+      }
+    }
+  }
+
+  @media (max-width: 996px) {
+    &__left {
+      justify-content: flex-start;
+      text-align: center;
+      min-height: 20vh;
+      max-height: 30vh;
+    }
+  }
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+
+    &__left,
+    &__right {
+      flex: 1 1 100%;
+      padding: 1rem;
+    }
+
+    &__left {
+      text-align: center;  // Center-align content on mobile view
+    }
+
+    &__right {
+      grid-template-columns: repeat(2, 1fr);  // 2 items in mobile view
+    }
+  }
+
+  @media (max-width: 478px) {
+    &__right {
+      grid-template-columns: repeat(2, 1fr);  // 2 items in mobile view
+      justify-items: center;  // Center-align content for right section
+    }
+
+    &__left {
+      padding: 1rem;
+      text-align: center;  // Center-align content for left section on mobile
+    }
+
+    &__right {
+      text-align: center;  // Center-align content for right section on mobile
+    }
+  }
+}

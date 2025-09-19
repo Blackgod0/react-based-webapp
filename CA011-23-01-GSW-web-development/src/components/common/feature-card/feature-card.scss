@@ -1,0 +1,37 @@
+.feature-card {
+    background-color: #e5e5e5;
+    color: #111;
+    padding: 2rem;
+    text-align: center;
+    width: 300px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+  
+    &__icon {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      transition: color 0.3s;
+    }
+  
+    &__title {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+  
+    &__desc {
+      font-size: 0.85rem;
+      line-height: 1.4;
+    }
+  
+    &:hover,
+    &.selected {
+      background-color: #111;
+      color: #fff;
+  
+      .feature-card__icon {
+        color: #fff;
+      }
+    }
+  }
+  

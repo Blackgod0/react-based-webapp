@@ -1,0 +1,35 @@
+.service-section {
+   
+  
+    @media (max-width: 478px) {
+      .container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100%;  // Ensure container takes full height for proper centering
+      }
+  
+      .row {
+        width: 100%;  // Ensure the row spans the full width
+        justify-content: center;  // Center content horizontally
+      }
+  
+      .col-12 {
+        text-align: center;  // Center text inside column
+        padding: 0 15px;  // Add some padding for mobile devices
+      }
+  
+      .heading {
+        font-size: 2rem;  // Reduce font size for smaller screens
+      }
+  
+      .subheading {
+        font-size: 1.25rem;  // Adjust subheading font size for better readability
+      }
+  
+      .content {
+        font-size: 0.9rem;  // Adjust content font size for mobile screens
+      }
+    }
+  }
+  

@@ -1,0 +1,62 @@
+.home-section2 {
+  padding: 4rem 2rem;
+  text-align: left;
+  background-color: #fff;
+
+  @media (max-width: 768px) {
+    padding: 1rem 2rem;
+   
+  }
+
+  @media (max-width: 478px) {
+    padding: 1rem 2rem;
+    text-align: center;  // Center-align text for smaller mobile views
+  }
+
+  .heading p {
+    font-size: 4rem;
+    font-weight: 100;
+    margin-bottom: 0.5rem;
+
+    @media (max-width: 768px) {
+      font-size: 3rem!important;
+    }
+
+    @media (max-width: 478px) {
+      font-size: 2rem!important;
+      text-align: center;
+    }
+  }
+
+  .sub-content {
+    max-width: 350px;
+    font-weight: 400;
+    margin-bottom: 0.5rem;
+    
+    @media (max-width: 478px) {
+  
+      margin-bottom: 0.5rem;
+      text-align: center;  // Center-align the content for mobile
+      margin-left: auto;
+      margin-right: auto;  // Center the sub-content block
+  
+      
+    }
+  }
+
+  .feature-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    justify-content: center;  // Ensure the grid is centered
+
+    @media (max-width: 992px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (max-width: 576px) {
+      grid-template-columns: repeat(1, 1fr);
+      justify-items: center;  // Centers the cards for small screens
+    }
+  }
+}

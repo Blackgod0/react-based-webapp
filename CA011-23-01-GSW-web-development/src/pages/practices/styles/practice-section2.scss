@@ -1,0 +1,52 @@
+.practice-section2 {
+  padding: 2rem;
+  background-color: #efefef;
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;  // Centers the content horizontally
+  justify-content: center;  // Centers the content vertically
+  text-align: center;  // Ensure text inside is centered
+
+  &__block {
+    margin-bottom: 4rem;
+  }
+
+  &__header {
+    margin-bottom: 1.5rem;
+
+    h2 {
+      font-size: 1.8rem;
+      font-weight: 400;
+      color: #222;
+    }
+
+    p {
+      font-size: 1rem;
+      color: #555;
+      margin-top: 0.5rem;
+    }
+  }
+
+  &__cards {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(1, 1fr);
+
+    @media (max-width: 478px) {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;  // Stack cards vertically for small screens
+      width: 100%;  // Ensure the cards take the full width
+    }
+
+    @media (min-width: 768px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (min-width: 992px) {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+}

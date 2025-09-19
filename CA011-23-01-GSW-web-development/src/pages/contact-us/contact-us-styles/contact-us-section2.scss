@@ -1,0 +1,182 @@
+.contact-us-section2 {
+  min-height: 100vh;
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #f5f5f5;
+
+  @media (max-width: 478px) {
+    padding: 0.5rem;
+    justify-content: flex-start;  // Adjust the content alignment for small screens
+  }
+
+  &__heading {
+    font-size: 4rem;
+    font-weight: 100;
+    margin-bottom: 3rem;
+
+    @media (max-width: 768px) {
+      font-size: 3rem;
+    }
+
+    @media (max-width: 478px) {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+  }
+
+  &__cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+
+    @media (max-width: 768px) {
+      justify-content: flex-start;
+
+      .contact-us-section2__card:nth-child(3) {
+        flex-basis: 100%;
+        max-width: unset;
+        margin-left: 0;
+      }
+    }
+
+    @media (max-width: 478px) {
+      flex-direction: column;
+      align-items: center;  // Center align cards in column direction
+      gap: 1rem;  // Reduced gap for smaller screens
+    }
+  }
+
+  &__card {
+    flex: 1 1 30%;
+    max-width: 350px;
+    min-width: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    padding: 1rem;
+
+    @media (max-width: 478px) {
+      max-width: 300px;
+      min-width: 300px;
+      padding: 0.5rem;  // Adjust padding for smaller screens
+      text-align: center;  // Center text inside the card
+      align-items: center;  // Center the content inside the card
+    }
+
+    h4 {
+      font-size: 1.2rem;
+      text-align: left;
+
+      @media (max-width: 478px) {
+        text-align: center;  // Center text for smaller screens
+      }
+    }
+
+    strong {
+      font-weight: 450;
+    }
+
+    p {
+      font-weight: 100;
+      text-align: left;
+
+      @media (max-width: 478px) {
+        text-align: center;  // Center text for smaller screens
+      }
+    }
+
+    a {
+      color: #007bff;
+      text-decoration: none;
+      font-weight: 500;
+      text-align: left;
+
+      @media (max-width: 478px) {
+        text-align: center;  // Center link for smaller screens
+      }
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  }
+
+  &__icon-wrap {
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 1rem;
+
+    @media (max-width: 478px) {
+      justify-content: center;  // Center icons for smaller screens
+    }
+  }
+
+  &__icon {
+    font-size: 2rem;
+    color: #222;
+    font-weight: 100;
+
+    @media (max-width: 768px) {
+      font-size: 1.7rem;
+    }
+  }
+
+  &__divider--card {
+    margin-top: 2.5rem;
+    border: none;
+    border-top: 1px solid #000;
+    width: 100%;
+  }
+
+  &__locations {
+    display: flex;
+    justify-content: start;
+    text-align: start;
+    flex-wrap: wrap;
+    gap: 7rem;
+    margin-top: 3rem;
+
+    @media (max-width: 768px) {
+      gap: 2rem;
+    }
+
+    @media (max-width: 478px) {
+      gap: 2rem;
+      flex-direction: column;  // Stack locations vertically for smaller screens
+      align-items: center;  // Center locations
+    }
+
+    div {
+      position: relative;
+      min-width: 150px;
+      font-size: 0.9rem;
+      font-weight: 100;
+      padding: 0 1rem;
+      text-align: center;
+
+      strong {
+        font-size: 1.2rem;
+      }
+
+      &:not(:last-child)::after {
+        content: "";
+        position: absolute;
+        top: 0.2rem;
+        right: 0;
+        height: 100%;
+        width: 1px;
+        background-color: #888;
+
+        @media (max-width: 768px) {
+          display: none;
+        }
+      }
+    }
+  }
+}

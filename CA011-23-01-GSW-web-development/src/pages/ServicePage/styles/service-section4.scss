@@ -1,0 +1,29 @@
+/* Service Section 4 styles */
+.service-section4 {
+    .heading {
+      font-weight: 300;
+      text-align: left;
+      font-size: 2rem;
+    }
+  
+    /* For screens with width of 478px or below */
+    @media (max-width: 478px) {
+      .heading {
+        text-align: center; /* Center the heading on small screens */
+        font-size: 1.75rem !important; /* Adjust the font size for small screens */
+      }
+  
+      .row {
+        display: flex;
+        flex-direction: column; /* Stack the cards vertically */
+        align-items: center; /* Center the cards */
+        justify-content: center;
+      }
+  
+      .col {
+        display: flex;
+        justify-content: center; /* Center individual cards */
+      }
+    }
+  }
+  

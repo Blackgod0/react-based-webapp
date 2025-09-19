@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.navbar>.container-fluid {
+    display: flex;
+    // flex-wrap: inherit;
+    align-items: center !important;
+    justify-content: space-between;
+    padding: 0px 0px 0px 18px;
+}
+
+.btn-purple {
+    background-color: #4e43a6 !important;
+    color: #fff !important;
+    height: 10vh !important;
+    display: flex;
+    align-items: center;
+
+    
+  }
+
+  .nav-link {
+   
+    &:hover {
+      color: #4e43a6 !important;
+    }
+  }
+  
+  
+  
